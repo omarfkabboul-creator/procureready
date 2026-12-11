@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;background:#F6F3EC;color:#13233F;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+a{color:#13233F}a:hover{color:#9A4515}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.narrow{max-width:760px}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-0.01em;line-height:1.15}
+.site-header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:20px 0}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:22px;letter-spacing:-0.02em}
+.brand .r{color:#9A4515}
+.nav{display:flex;gap:18px;flex-wrap:wrap;align-items:center;font-size:15px}
+.nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
+.btn-p{background:#13233F;color:#fff}.btn-p:hover{background:#24375C;color:#fff}
+.btn-s{background:transparent;border:2px solid #13233F;color:#13233F}.btn-s:hover{background:#EDE8DC;color:#13233F}
+.btn-w{background:#fff;color:#13233F}.btn-w:hover{background:#EDE8DC;color:#13233F}
+.card{background:#fff;border:1px solid #DDD6C6;border-radius:16px}
+.muted{color:#3D4759}
+.small{font-size:14px;color:#4A5468}
+.grid{display:flex;flex-wrap:wrap;gap:16px}
+.grid>*{flex:1 1 300px;min-width:0}
+section{padding:0 0 64px}
+.t{width:100%;border-collapse:separate;border-spacing:0;font-size:15px}
+.t th,.t td{padding:8px;border-bottom:1px solid #E7E2D6;text-align:left;font-weight:400}
+.t thead th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#5B6475;font-weight:600}
+.t tfoot td{border-bottom:0;font-weight:600}
+.price{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:44px;line-height:1.1}
+.site-footer{border-top:1px solid #DDD6C6;padding:24px 0 40px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:#4A5468}
+.site-footer nav{display:flex;gap:16px;flex-wrap:wrap}
+.legal h1{font-size:40px;margin:24px 0 8px}
+.legal h2{font-size:22px;margin:32px 0 8px}
+.legal p,.legal li{font-size:16px}
+.legal .updated{font-size:14px;color:#4A5468}
